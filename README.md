@@ -1,143 +1,66 @@
+<h1 align="center">Sudarshan Ajoy Sindhu</h1>
 
+<p align="center">Security engineer and red teamer · Integrated M.Tech, IIIT Gwalior (2028)</p>
 
----
-
-<div align="center">
-
-<!-- Dynamic Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3&height=180&section=header&text=Sudarshan%20Ajoy%20Sindhu&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Red%20Team%20Specialist%20%7C%20Malware%20Analyst%20%7C%20Cybersecurity%20Researcher&descSize=18&descAlignY=52" width="100%" />
-
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00ff9d&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Red+Team+Specialist+%F0%9F%9B%A1%EF%B8%8F;Malware+Analysis+%7C+Web%2FAPI+Pentesting+%7C+Cloud+Security;Breaking+systems+to+build+safer+ones+%E2%9A%A1" alt="Typing SVG" />
-
-<!-- Profile Views & Socials -->
-<br/>
-<br/>
-<a href="https://github.com/sudu787">
-  <img src="https://komarev.com/ghpvc/?username=sudu787&label=Profile%20Views&color=00ff9d&style=for-the-badge" alt="Profile Views" />
-</a>
-&nbsp;
-<a href="https://github.com/sudu787?tab=followers">
-  <img src="https://img.shields.io/github/followers/sudu787?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />
-</a>
-&nbsp;
-<a href="https://sudarshanajoysindhu.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Website-00ff9d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sudarshan787">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://sudarshanajoysindhu.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-sudarshanajoysindhu.vercel.app-34d399?style=flat-square&labelColor=0d1117&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/sudarshan787"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-sudarshan787-34d399?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=white"></a>
+  <a href="https://medium.com/@sudarshanajoysindhu"><img alt="Medium" src="https://img.shields.io/badge/Medium-write--ups-34d399?style=flat-square&labelColor=0d1117&logo=medium&logoColor=white"></a>
+  <a href="mailto:sudarshanajoysindhu@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hi-34d399?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=white"></a>
+</p>
 
 ---
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> /whoami
+I build security tools and take systems apart to see how they fail: web and API pentesting, malware analysis, cloud security and applied cryptography.
+Member of **Zero Day Club IIITM**, where we run attack simulations, dissect malware and play CTFs.
+Right now I'm working on **rustscan-rs** and **SecureFlow AI**, and I'm open to red team and security internships.
 
-<img align="right" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" width="380" alt="coding-gif" />
+## Selected work
 
-```yaml
-name: Sudarshan Ajoy Sindhu
-located_in: India
-education:
-  degree: Integrated M.Tech
-  field: Information Technology
-  university: IIITM Gwalior (Expected 2028)
-  club: Zero Day Club IIITM
+| Project | What it does | Stack |
+|---|---|---|
+| [**SecureFlow AI**](https://github.com/sudu787/secureflow-ai) · [live](https://secureflow-ai.vercel.app) | Five AI agents (triage, investigation, threat intel, memory, response) share one knowledge graph to work SOC alerts. FlowZint AI Hackathon 2026. | Python, FastAPI, Next.js |
+| [**PhishGuard Pro**](https://github.com/sudu787/phishguard-pro) | Chrome extension that checks pages in two tiers: XGBoost on the URL in under 20 ms, then a random forest on 58 URL and page features. | Python, FastAPI, XGBoost |
+| [**rustscan-rs**](https://github.com/sudu787/portscanner) | Async TCP and UDP port scanner with banner grabbing, TLS certificate inspection and JSON, CSV and HTML reports. | Rust, Tokio |
+| [**Post-quantum handshake**](https://github.com/sudu787/postquantum) | A TLS-style handshake on the CNSA 2.0 suite: ML-KEM-1024, ML-DSA-87, HKDF-SHA384 and AES-256-GCM. | Python |
+| [**BlueFuzz**](https://github.com/sudu787/zeroday_zeroradio) | Fuzzes the Linux Bluetooth stack through the virtual HCI (`/dev/vhci`), so no radio hardware is needed. | Python |
+| [**LWE decoding study**](https://github.com/sudu787/crypto_project) | Shows that retries on re-randomised lattice bases are not independent, against a common assumption. | Python, Jupyter |
 
-currently_working_on: PhishGuard Pro & Pentest Reporter
-currently_learning: Advanced Malware Analysis & Cloud Sec
-interests:
-  - Reverse Engineering
-  - Offensive Security
-  - Malware Dissection
-  - Ethical Hacking
+Also: [EntropyLens](https://github.com/sudu787/Cryptographic_Randomness_Generator-) · [PlumeTrace](https://github.com/sudu787/Plumetrace) · [OSCAR Track 8](https://github.com/sudu787/track8-ai-pipeline-testing) · [SyncSphere](https://github.com/sudu787/Distributed-) · [Boardgame Lab](https://github.com/sudu787/boardgame-lab)
 
-fun_fact: "I break things so I can figure out how to put them back together securely."
-```
+## Tools
 
-<br clear="both"/>
+<img alt="Python, Rust, C++, JavaScript, TypeScript, Bash, FastAPI, Flask, PyTorch, Next.js, PostgreSQL, Docker, Google Cloud, Linux, Git" src="https://skillicons.dev/icons?i=py,rust,cpp,js,ts,bash,fastapi,flask,pytorch,nextjs,postgres,docker,gcp,linux,git&perline=15">
 
----
+On engagements: Burp Suite, Nmap, Wireshark, Metasploit, Ghidra, x64dbg.
 
-## 🛠️ Technical Arsenal
+## Certifications
 
-<div align="center">
+[Google Cloud Security](https://www.credly.com/badges/6ca941e2-f56f-4ad5-952f-f2367630da8b/linked_in_profile) · [Cisco Ethical Hacker](https://www.credly.com/badges/2a2cc1ab-f223-4484-8417-38649f392bd2/linked_in_profile) · [IBM Malware Analysis](https://www.coursera.org/account/accomplishments/verify/LXGK5NB0V726) · [ISO/IEC 27001](https://www.skillfront.com/Badges/18744625721235) · [API Security Fundamentals](https://www.credly.com/badges/586244fb-be62-4d26-9571-a8367075aa6d/linked_in_profile)
 
-### 🔬 Reverse Engineering
-![Ghidra](https://img.shields.io/badge/Ghidra-red?style=flat-square&logo=data:image/svg+xml;base64,)
-![x64dbg](https://img.shields.io/badge/x64dbg-blue?style=flat-square)
-![Assembly](https://img.shields.io/badge/Assembly-gray?style=flat-square)
-![ProcMon](https://img.shields.io/badge/ProcMon-purple?style=flat-square)
-![Malware Analysis](https://img.shields.io/badge/Malware_Analysis-darkred?style=flat-square)
+## Latest write-ups
 
-### ⚔️ Offensive Security
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-ff6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Pentesting](https://img.shields.io/badge/Web/Network_Pentest-00ff9d?style=flat-square)
+<!-- BLOG-POST-LIST:START -->
+- [TakeOver | TryHackMe | CTF](https://medium.com/@sudarshanajoysindhu/takeover-try-hackme-complete-walkthrough-thm-fc011f2e7ead) · Jul 2026
+- [Sensitive Information Disclosure | TryHackMe Walkthrough | THM AI Security](https://medium.com/@sudarshanajoysindhu/sensitive-information-disclosure-tryhackme-walkthrough-thm-ai-security-620ff1b93e0d) · Jun 2026
+- [A Complete Walkthrough of TryHackMe’s Data Poisoning in RAG System](https://medium.com/@sudarshanajoysindhu/a-complete-walkthrough-of-tryhackmes-data-poisoning-in-rag-system-136aa9efb30b) · Jun 2026
+- [TryHackMe — RAG Security Fundamentals | Full Walkthrough](https://medium.com/@sudarshanajoysindhu/tryhackme-rag-security-fundamentals-full-walkthrough-19bd11c78ef7) · Jun 2026
+<!-- BLOG-POST-LIST:END -->
 
-### 💻 Development & Cloud
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C/C++](https://img.shields.io/badge/C/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+## Activity
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sudu787&show_icons=true&hide_border=true&theme=github_dark&icon_color=34d399&title_color=34d399&rank_icon=github&hide=stars">
+    <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=sudu787&show_icons=true&hide_border=true&icon_color=059669&title_color=059669&rank_icon=github&hide=stars">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sudu787&theme=github-dark-blue&hide_border=true&ring=34D399&fire=34D399&currStreakLabel=34D399">
+    <img alt="GitHub streak" height="165" src="https://streak-stats.demolab.com?user=sudu787&hide_border=true&ring=059669&fire=059669&currStreakLabel=059669">
+  </picture>
+</p>
 
----
-
-## 🚀 Featured Operations
-
-<table>
-<tr>
-<td width="50%">
-
-### 🛡️ [PhishGuard Pro](https://github.com/sudu787/phishguard-pro)
-Real-time cybersecurity Chrome extension powered by a **custom-trained DistilBERT NLP model** and an **XGBoost heuristic engine**. Integrated an autonomous LLM (Llama-3.3 70B via Groq) to act as a virtual SOC Analyst.
-
-</td>
-<td width="50%">
-
-### 📋 [Pentest Reporter](https://github.com/sudu787/pentest-reporter-mvp) · [Live Demo ↗](https://pentest-frontend-production.up.railway.app/)
-Full-stack security reporting platform for penetration testers. Features **Google OAuth 2.0**, **OTP-based email login**, and a robust PostgreSQL schema. Deployed as a containerized microservices architecture.
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏅 Certifications
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Google_Cloud-Security-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Cisco-Ethical_Hacker-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/IBM-Malware_Analysis-054ADA?style=for-the-badge&logo=ibm&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/ISO/IEC-27001-009639?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/APISec-API_Security-FF6C37?style=for-the-badge&labelColor=0d1117" />
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sudu787&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=sudu787&theme=radical&hide_border=true&background=0D1117&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudu787&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9d&text_color=c9d1d9" width="40%" />
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/sudu787/sudu787/output/github-snake-dark.svg" alt="github-snake" onerror="this.style.display='none'"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudu787/sudu787/output/github-snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/sudu787/sudu787/output/github-snake.svg">
+</picture>
