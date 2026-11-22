@@ -8,15 +8,22 @@ on:
 permissions:
   contents: write
 
+# one run at a time: a second click waits instead of racing the first to push
+concurrency:
+  group: blog-posts
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://medium.com/feed/@sudarshanajoysindhu"
           max_post_count: 4
-          template: "- [$title]($url) · $date $newline"
+          # leading $newline keeps the first post off the START marker's line
+          template: "$newline- [$title]($url) · $date"
           date_format: "mmm yyyy"
+          item_exec: "post.url = post.url.split('?')[0]"
           commit_message: "Update latest Medium write-ups"
