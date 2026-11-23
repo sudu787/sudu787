@@ -44,8 +44,7 @@ On engagements: Burp Suite, Nmap, Wireshark, Metasploit, Ghidra, x64dbg.
 - [TakeOver |TRY HACKME|CTF](https://medium.com/@sudarshanajoysindhu/takeover-try-hackme-complete-walkthrough-thm-fc011f2e7ead) · Jul 2026
 - [Sensitive Information Disclosure | TryHackMe Walkthrough| THM AI SECURITY](https://medium.com/@sudarshanajoysindhu/sensitive-information-disclosure-tryhackme-walkthrough-thm-ai-security-620ff1b93e0d) · Jun 2026
 - [A Complete Walkthrough of TryHackMe’s Data Poisoning in RAG System](https://medium.com/@sudarshanajoysindhu/a-complete-walkthrough-of-tryhackmes-data-poisoning-in-rag-system-136aa9efb30b) · Jun 2026
-- [TryHackMe — RAG Security Fundamentals | Full Walkthrough](https://medium.com/@sudarshanajoysindhu/tryhackme-rag-security-fundamentals-full-walkthrough-19bd11c78ef7) · Jun 2026
-<!-- BLOG-POST-LIST:END -->
+- [TryHackMe — RAG Security Fundamentals | Full Walkthrough](https://medium.com/@sudarshanajoysindhu/tryhackme-rag-security-fundamentals-full-walkthrough-19bd11c78ef7) · Jun 2026<!-- BLOG-POST-LIST:END -->
 
 ## Activity
 
